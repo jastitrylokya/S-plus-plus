@@ -1,6 +1,7 @@
-# S++ - My Language
+# S++ V2 - My Language
 
 S++ tells WHERE, WHY, HOW for errors.
+Better than Elm for beginners!
 
 Normal languages only say "Error".
 S++ says:
@@ -9,10 +10,11 @@ WHY - Why error came?
 HOW - How to fix?
 
 Example:
-coutt << "Hi";
+print(Hello)
 S++ says:
-WHERE: Line 3
-WHY: coutt spelling tappu
-FIX: coutt ni cout ga marchu
+WHERE: Line 1 lo
+WHY: " mark ledu
+HOW TO FIX: print("Hello") ani raayi
 
-Made by jastitrylokya from Guntur, Andhra Pradesh.
+Created by Trylokya - Creator of S++
+V2 - Now with WHERE, WHY, HOW TO FIX!
