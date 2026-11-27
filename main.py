@@ -36,7 +36,7 @@ def s_plus_plus(code):
 
         # 3. Teliyani command
         else:
-            print(f"\n❌ J++ ERROR in Line {i}: {line}")
+            print(f"\n❌ S++ ERROR in Line {i}: {line}")
             print(f"📍 WHERE: Line {i} lo")
             print(f"❓ WHY: '{line.split()[0]}' ane command J++ ki teliyadu")
             print(f"✅ HOW TO FIX: print() use chey, Ex: print(\"Hi\")")
