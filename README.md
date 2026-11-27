@@ -1,5 +1,5 @@
 # S++ V2 - My Language
-this is for btech 1st year students who suffer with errors
+This is for btech 1st year students who suffer with errors
 S++ tells WHERE, WHY, HOW for errors.
 Better than Elm for beginners!
 
