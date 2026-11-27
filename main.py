@@ -1,4 +1,4 @@
-# J++ V2 - Created by Trylokya
+# S++ V2 - Created by Trylokya
 # WHERE, WHY, HOW TO FIX - Error ni amma laaga chepthundi!
 
 def s_plus_plus(code):
@@ -12,13 +12,13 @@ def s_plus_plus(code):
         # 1. PRINT check
         if line.startswith("print"):
             if "(" not in line or ")" not in line:
-                print(f"\n❌ J++ ERROR in Line {i}: {line}")
+                print(f"\n❌ S++ ERROR in Line {i}: {line}")
                 print(f"📍 WHERE: Line {i} lo")
-                print(f"❓ WHY: print ki () brackets ledu, anduke J++ ki ardham kaledu")
+                print(f"❓ WHY: print ki () brackets ledu, anduke S++ ki ardham kaledu")
                 print(f"✅ HOW TO FIX: Ila raayi -> print(\"Hello\")")
                 return
             if line.count('"') % 2 != 0:
-                print(f"\n❌ J++ ERROR in Line {i}: {line}")
+                print(f"\n❌ S++ ERROR in Line {i}: {line}")
                 print(f"📍 WHERE: Line {i} lo")
                 print(f"❓ WHY: \" mark open chesav kani close cheyaledu")
                 print(f"✅ HOW TO FIX: Ila raayi -> print(\"Hello\")")
@@ -45,8 +45,8 @@ def s_plus_plus(code):
     print("\n🎉 S++ : Super! Thappu ledu! Nuvvu perfect ga rasav!")
 
 # --- TEST CHEY ---
-print("--- J++ V2 Testing ---")
+print("--- S++ V2 Testing ---")
 my_code = """print("Hello")
 print(Hello)
 """
-J_plus_plus(my_code)
+S_plus_plus(my_code)
