@@ -1,20 +1,20 @@
-# s++ V2 - My Language
+# J++ V2 - My Language
 This is for btech 1st year students who suffer with errors
-S++ tells WHERE, WHY, HOW for errors.
+J+++ tells WHERE, WHY, HOW for errors.
 Better than Elm for beginners!
 
 Normal languages only say "Error".
-S++ says:
+J++ says:
 WHERE - Which line?
 WHY - Why error came?
 HOW - How to fix?
 
 Example:
 print(Hello)
-S++ says:
+J++ says:
 WHERE: Line 1 lo
 WHY: " mark ledu
 HOW TO FIX: print("Hello") ani raayi
 
-Created by Trylokya - Creator of S++
+Created by Trylokya - Creator of j++
 V2 - Now with WHERE, WHY, HOW TO FIX!
