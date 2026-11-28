@@ -38,7 +38,7 @@ def s_plus_plus(code):
         else:
             print(f"\n❌ S++ ERROR in Line {i}: {line}")
             print(f"📍 WHERE: Line {i} lo")
-            print(f"❓ WHY: '{line.split()[0]}' ane command J++ ki teliyadu")
+            print(f"❓ WHY: '{line.split()[0]}' ane command S++ ki teliyadu")
             print(f"✅ HOW TO FIX: print() use chey, Ex: print(\"Hi\")")
             return
 
