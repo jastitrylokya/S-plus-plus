@@ -16,5 +16,5 @@ WHERE: Line 1 lo
 WHY: " mark ledu
 HOW TO FIX: print("Hello") ani raayi
 
-Created by Trylokya - Creator of s++
+Created by jasti Trylokya - Creator of s++
 V2 - Now with WHERE, WHY, HOW TO FIX!
